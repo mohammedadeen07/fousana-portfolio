@@ -240,9 +240,9 @@ export default function App() {
             animate="visible"
             className="md:col-span-7 space-y-6"
           >
-            <span className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.18em] text-[#00f0ff] bg-[#00f0ff]/10 border border-[#00f0ff]/30 px-3.5 py-1.5 rounded-full">
-              <Sparkles className="w-3.5 h-3.5" />
-              {portfolioData.role}
+            <span className="inline-flex items-center gap-2 font-mono text-[10px] sm:text-xs uppercase tracking-[0.12em] sm:tracking-[0.18em] text-[#00f0ff] bg-[#00f0ff]/10 border border-[#00f0ff]/30 px-3.5 py-1.5 rounded-xl sm:rounded-full max-w-full leading-relaxed">
+              <Sparkles className="w-3.5 h-3.5 shrink-0" />
+              <span className="text-left">{portfolioData.role}</span>
             </span>
             <h1 className="font-display text-4xl sm:text-6xl font-extrabold leading-[1.08] tracking-tight text-white">
               Hello, I&apos;m <br />
