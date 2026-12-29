@@ -309,7 +309,7 @@ export default function App() {
             </h2>
           </motion.div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-6">
             {portfolioData.activities.map((item, idx) => (
               <motion.article
                 key={item.id}
@@ -327,24 +327,26 @@ export default function App() {
                     images: [item.image],
                   })
                 }
-                className="neon-card rounded-2xl overflow-hidden flex flex-col group cursor-pointer"
+                className="neon-card rounded-xl sm:rounded-2xl overflow-hidden flex flex-col group cursor-pointer"
               >
-                <div className="h-48 overflow-hidden relative">
+                <div className="h-28 sm:h-48 overflow-hidden relative">
                   <img
                     src={item.image}
                     alt={item.title}
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#05070d]/90 via-transparent to-transparent" />
-                  <span className="absolute bottom-3 left-3 font-mono text-[11px] bg-black/75 backdrop-blur-sm border border-sky-400/30 px-2.5 py-1 rounded-full text-[#00f0ff]">
+                  <span className="absolute bottom-2 left-2 sm:bottom-3 sm:left-3 font-mono text-[9px] sm:text-[11px] bg-black/75 backdrop-blur-sm border border-sky-400/30 px-2 py-0.5 sm:px-2.5 sm:py-1 rounded-full text-[#00f0ff]">
                     {item.date}
                   </span>
                 </div>
-                <div className="p-5 flex-1 flex flex-col">
-                  <h3 className="font-display font-bold text-lg mb-2 leading-snug text-white">
+                <div className="p-3 sm:p-5 flex-1 flex flex-col">
+                  <h3 className="font-display font-bold text-xs sm:text-lg mb-1 sm:mb-2 leading-snug text-white">
                     {item.title}
                   </h3>
-                  <p className="text-zinc-300 text-sm leading-relaxed">{item.description}</p>
+                  <p className="text-zinc-300 text-[11px] sm:text-sm leading-relaxed line-clamp-3 sm:line-clamp-none">
+                    {item.description}
+                  </p>
                 </div>
               </motion.article>
             ))}
