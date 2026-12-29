@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", sans-serif;
+  --font-sans: "Outfit", sans-serif;
+  --font-mono: "Space Mono", monospace;
+}
+:root {
+  background-color: #05070d;
+  color: #f4f4f5;
+  font-family: var(--font-sans);
+  color-scheme: dark;
+}
+
+body {
+  background-color: #05070d;
+  color: #f4f4f5;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.text-neon-blue {
+  background: linear-gradient(90deg, #00f0ff, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.bg-neon-blue {
+  background: linear-gradient(90deg, #00f0ff, #2563eb);
+}
+
+.neon-card {
+  background: rgba(12, 18, 32, 0.65);
+  border: 1px solid rgba(56, 189, 248, 0.16);
+  backdrop-filter: blur(12px);
+  color: #f4f4f5;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.neon-card:hover {
+  border-color: rgba(0, 240, 255, 0.55);
+  box-shadow: 0 0 32px rgba(0, 240, 255, 0.16);
+}
